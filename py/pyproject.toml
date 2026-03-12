@@ -160,7 +160,7 @@ core = [
 ]
 
 [tool.poetry.group.dev.dependencies]
-black = "^24.3.0"
+black = ">=24.3,<27.0"
 colorama = "^0.4.6"
 isort = "5.12.0"
 mypy = "^1.5.1"
